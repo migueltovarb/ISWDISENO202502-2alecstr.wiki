@@ -660,21 +660,6 @@ href="file:///C:/Users/ALEJAN~1/AppData/Local/Temp/msohtmlclip1/01/clip_colorsch
 	mso-generic-font-family:swiss;
 	mso-font-pitch:variable;
 	mso-font-signature:536871559 3 0 0 415 0;}
-@font-face
-	{font-family:"Segoe UI Emoji";
-	panose-1:2 11 5 2 4 2 4 2 2 3;
-	mso-font-charset:0;
-	mso-generic-font-family:swiss;
-	mso-font-pitch:variable;
-	mso-font-signature:3 33554432 134217728 0 1 0;}
-@font-face
-	{font-family:"SF Pro Display";
-	panose-1:0 0 3 0 0 0 0 0 0 0;
-	mso-font-charset:0;
-	mso-generic-font-family:modern;
-	mso-font-format:other;
-	mso-font-pitch:variable;
-	mso-font-signature:536871567 3 0 0 415 0;}
  /* Style Definitions */
  p.MsoNormal, li.MsoNormal, div.MsoNormal
 	{mso-style-unhide:no;
@@ -699,57 +684,6 @@ href="file:///C:/Users/ALEJAN~1/AppData/Local/Temp/msohtmlclip1/01/clip_colorsch
 	mso-font-kerning:1.0pt;
 	mso-ligatures:standardcontextual;
 	mso-fareast-language:EN-US;}
-h1
-	{mso-style-priority:9;
-	mso-style-unhide:no;
-	mso-style-qformat:yes;
-	mso-style-link:"Título 1 Car";
-	mso-style-next:Normal;
-	margin-top:18.0pt;
-	margin-right:0cm;
-	margin-bottom:4.0pt;
-	margin-left:0cm;
-	line-height:115%;
-	mso-pagination:widow-orphan lines-together;
-	page-break-after:avoid;
-	mso-outline-level:1;
-	font-size:20.0pt;
-	font-family:"Aptos Display",sans-serif;
-	mso-ascii-font-family:"Aptos Display";
-	mso-ascii-theme-font:major-latin;
-	mso-fareast-font-family:"Times New Roman";
-	mso-fareast-theme-font:major-fareast;
-	mso-hansi-font-family:"Aptos Display";
-	mso-hansi-theme-font:major-latin;
-	mso-bidi-font-family:"Times New Roman";
-	mso-bidi-theme-font:major-bidi;
-	color:#0F4761;
-	mso-themecolor:accent1;
-	mso-themeshade:191;
-	mso-font-kerning:1.0pt;
-	mso-ligatures:standardcontextual;
-	mso-fareast-language:EN-US;
-	font-weight:normal;}
-span.Ttulo1Car
-	{mso-style-name:"Título 1 Car";
-	mso-style-priority:9;
-	mso-style-unhide:no;
-	mso-style-locked:yes;
-	mso-style-link:"Título 1";
-	mso-ansi-font-size:20.0pt;
-	mso-bidi-font-size:20.0pt;
-	font-family:"Aptos Display",sans-serif;
-	mso-ascii-font-family:"Aptos Display";
-	mso-ascii-theme-font:major-latin;
-	mso-fareast-font-family:"Times New Roman";
-	mso-fareast-theme-font:major-fareast;
-	mso-hansi-font-family:"Aptos Display";
-	mso-hansi-theme-font:major-latin;
-	mso-bidi-font-family:"Times New Roman";
-	mso-bidi-theme-font:major-bidi;
-	color:#0F4761;
-	mso-themecolor:accent1;
-	mso-themeshade:191;}
 .MsoChpDefault
 	{mso-style-type:export-only;
 	mso-default-props:yes;
@@ -770,8 +704,8 @@ span.Ttulo1Car
 @page WordSection1
 	{size:612.0pt 792.0pt;
 	margin:70.85pt 3.0cm 70.85pt 3.0cm;
-	mso-header-margin:35.4pt;
-	mso-footer-margin:35.4pt;
+	mso-header-margin:36.0pt;
+	mso-footer-margin:36.0pt;
 	mso-paper-source:0;}
 div.WordSection1
 	{page:WordSection1;}
@@ -810,44 +744,36 @@ div.WordSection1
 <body lang=ES-CO style='tab-interval:35.4pt;word-wrap:break-word'>
 <!--StartFragment-->
 
-<h1 align=center style='text-align:center'><b><span style='font-size:14.0pt;
-line-height:115%;font-family:"SF Pro Display";color:windowtext'>Requerimientos
-Funcionales<o:p></o:p></span></b></h1>
-
 <p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
 
-Código | Nombre    breve | Descripción | Prioridad | Regla    de negocio asociada
+Código | Atributo de calidad | Estímulo | Respuesta esperada del sistema | Métrica de satisfacción
 -- | -- | -- | -- | --
-RF-01 | Registro de pacientes | El sistema debe permitir el registro de nuevos pacientes   capturando nombre, identificación, contacto y datos médicos básicos. | Alta | RN-01
-RF-02 | Autenticación de pacientes | El sistema debe permitir que el paciente inicie sesión   mediante correo y contraseña. | Alta | RN-02
-RF-03 | Autenticación de médicos | El sistema debe permitir que los médicos accedan al   sistema mediante credenciales asignadas. | Alta | RN-02
-RF-04 | Gestión de perfil del paciente | El sistema debe permitir que el paciente actualice sus   datos personales y de contacto. | Media | RN-01
-RF-05 | Gestión de perfil del médico | El sistema debe permitir que el médico edite su   información profesional, especialidad y datos de contacto institucional. | Media | RN-03
-RF-06 | Visualizar disponibilidad médica | El sistema debe mostrar al paciente únicamente los   horarios disponibles para cada médico seleccionado. | Alta | RN-04
-RF-07 | Agendar cita | El sistema debe permitir que el paciente agende una cita   seleccionando médico, fecha, hora y motivo. | Alta | RN-04, RN-05
-RF-08 | Validación de conflictos de agenda | El sistema debe impedir la creación de citas en horarios   ya ocupados o bloqueados. | Alta | RN-04
-RF-09 | Modificación de citas | El sistema debe permitir que el paciente modifique la   fecha y hora de una cita siempre que cumpla con los criterios temporales   permitidos. | Alta | RN-06
-RF-10 | Cancelación de citas | El sistema debe permitir que el paciente cancele una cita   registrada, respetando restricciones de tiempo. | Alta | RN-07
-RF-11 | Registro de disponibilidad médica | El sistema debe permitir a los médicos establecer sus   horarios de atención y días disponibles. | Alta | RN-03
-RF-12 | Administración de horarios excepcionales | El sistema debe permitir a los médicos bloquear horarios   en casos especiales (congresos, licencias, etc.). | Media | RN-03
-RF-13 | Envío de notificaciones de confirmación | El sistema debe enviar una notificación al paciente al   agendar, modificar o cancelar una cita. | Alta | RN-08
-RF-14 | Envío de recordatorios previos | El sistema debe enviar recordatorios automáticos al   paciente (ej.: 24 horas antes de la cita). | Media | RN-09
-RF-15 | Notificaciones al médico | El sistema debe enviar notificaciones al médico cuando se   registre, modifique o cancele una cita en su agenda. | Media | RN-10
-RF-16 | Gestión de especialidades médicas | El sistema debe permitir administrar categorías y   especialidades médicas asociadas a los doctores. | Media | RN-11
-RF-17 | Búsqueda de médicos | El sistema debe permitir que el paciente busque médicos   por nombre, especialidad o disponibilidad. | Media | RN-11
-RF-18 | Visualización de historial de citas | El sistema debe permitir que el paciente consulte citas   pasadas y futuras. | Baja | RN-12
-RF-19 | Historial de atenciones para médicos | El sistema debe permitir a los médicos consultar el   historial de citas atendidas. | Baja | RN-12
-RF-20 | Panel administrativo | El sistema debe permitir al administrador gestionar   usuarios, médicos, horarios, estadísticas y configuración general. | Alta | RN-13
-RF-21 | Gestión de roles y permisos | El sistema debe definir y controlar permisos para   administrador, médico y paciente. | Alta | RN-14
-RF-22 | Reporte de citas por periodo | El sistema debe generar reportes de citas por día, semana,   mes o médico. | Media | RN-15
-RF-23 | Registro de auditoría | El sistema debe almacenar eventos relevantes como   ingresos, creación, modificación y cancelación de citas. | Alta | RN-16
-RF-24 | Recuperación de contraseña | El sistema debe permitir a los usuarios recuperar su   contraseña mediante correo electrónico. | Media | RN-17
-RF-25 | Gestión de configuración del sistema | El sistema debe permitir definir parámetros como tiempos   mínimos para modificar o cancelar citas. | Media | RN-18
+EC-01 | Rendimiento | 200 usuarios pacientes   intentan consultar agenda de médicos de forma simultánea. | El sistema responde a   cada consulta sin errores ni bloqueos. | Tiempo de respuesta   promedio ≤ 3 s y sin caídas del servicio.
+EC-02 | Rendimiento | Un paciente solicita la   generación de un reporte de citas del último mes. | El sistema procesa y   muestra el reporte correctamente. | Reporte generado en ≤ 5   s.
+EC-03 | Rendimiento | Varios pacientes   agendan citas de forma concurrente con un mismo médico. | El sistema registra   solo citas en horarios disponibles y evita solapamientos. | 0 colisiones de   horario; transacciones concurrentes exitosas.
+EC-04 | Disponibilidad | Un paciente intenta   acceder al sistema en horario pico. | El sistema se mantiene   accesible y funcional. | Disponibilidad mensual   ≥ 99.5%.
+EC-05 | Disponibilidad | Se reinicia el servidor   de aplicación por mantenimiento planificado. | El sistema se   restablece automáticamente sin intervención manual adicional. | Tiempo de   indisponibilidad ≤ 2 minutos.
+EC-06 | Seguridad | Un usuario introduce 5   veces una contraseña incorrecta. | El sistema bloquea   temporalmente la cuenta y registra el evento. | Bloqueo activado al 5.º   intento fallido; evento registrado en auditoría.
+EC-07 | Seguridad | Un atacante intenta   acceder a recursos de administrador usando rol de paciente. | El sistema deniega el   acceso y registra el intento no autorizado. | 100% de intentos no   autorizados rechazados; eventos registrados.
+EC-08 | Seguridad | Un usuario se autentica   correctamente. | El sistema establece   sesión segura y protege los datos transmitidos. | Todas las peticiones   posteriores viajan por HTTPS (TLS 1.2+); sin datos en texto plano.
+EC-09 | Seguridad | Un atacante intenta   interceptar credenciales en tránsito. | El cifrado impide leer   credenciales y datos sensibles. | No es posible recuperar   credenciales en texto claro a partir del tráfico capturado.
+EC-10 | Usabilidad | Un paciente que nunca   ha usado el sistema intenta agendar una cita. | El usuario logra   completar el agendamiento sin ayuda externa. | 80% de usuarios nuevos   completan el flujo en ≤ 3 minutos y ≤ 3 clics principales.
+EC-11 | Usabilidad | Un paciente comete un   error al ingresar un dato obligatorio. | El sistema muestra un   mensaje claro indicando el campo y el error. | 100% de errores de   validación muestran mensajes específicos y comprensibles.
+EC-12 | Usabilidad | Un usuario accede desde   un dispositivo móvil. | La interfaz se adapta   correctamente al tamaño de pantalla. | No se presentan barras   de desplazamiento horizontales innecesarias; todas las funciones clave   accesibles.
+EC-13 | Recuperación | Se produce una falla   inesperada del servidor de base de datos. | El sistema entra en   modo de recuperación y restablece la operación. | Recuperación en ≤ 5   minutos, sin pérdida de datos confirmados.
+EC-14 | Recuperación | Se restaura una copia   de seguridad tras un incidente crítico. | El sistema queda   operativo con la información coherente al último respaldo. | Pérdida máxima de datos   ≤ 24 horas (según política de backups).
+EC-15 | Consistencia | Un paciente modifica   una cita mientras el médico revisa la misma agenda. | El sistema asegura que   ambos visualicen finalmente el mismo estado de la cita. | No existen   discrepancias entre la agenda del médico y la vista del paciente tras la   operación.
+EC-16 | Consistencia | Se genera un reporte de   citas después de varias cancelaciones. | El reporte reflejará   correctamente el estado final de las citas (activas/canceladas). | 100% de coincidencia   entre el reporte y los registros en base de datos.
+EC-17 | Escalabilidad | La clínica duplica el   número de médicos y pacientes en 6 meses. | El sistema continúa   operando sin rediseños críticos y manteniendo tiempos aceptables. | Tiempo de respuesta   promedio se incrementa ≤ 20% y se mantiene dentro de los RNF de rendimiento.
+EC-18 | Escalabilidad | Se integra un nuevo   módulo de recordatorios por SMS. | El sistema incorpora el   nuevo canal sin afectar la funcionalidad de correo existente. | 0 incidencias nuevas en   el canal de correo; coexistencia de ambos canales.
+EC-19 | Mantenibilidad | Se requiere cambiar la   política de tiempo mínimo para cancelar citas. | El cambio se aplica   modificando solo parámetros de configuración, sin ajustes de código extensos. | Tiempo de cambio ≤ 2   horas; sin defectos posteriores relacionados.
+EC-20 | Mantenibilidad | Se detecta un defecto   en el módulo de agenda. | El equipo realiza la   corrección y despliegue controlado sin interrumpir el servicio principal. | Corrección y despliegue   en una ventana controlada, sin downtime mayor a 5 minutos.
 
 
 
-<p class=MsoNormal><span lang=EN-US style='mso-ansi-language:EN-US'><o:p>&nbsp;</o:p></span></p>
+<p class=MsoNormal><br clear=all style='mso-special-character:line-break'>
+<o:p></o:p></p>
 
 <!--EndFragment-->
 </body>
